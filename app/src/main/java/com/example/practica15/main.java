@@ -1,6 +1,9 @@
 package com.example.practica15;
 
+import android.content.Intent;
 import android.os.Bundle;
+import android.view.View;
+import android.widget.ImageButton;
 
 import androidx.activity.EdgeToEdge;
 import androidx.appcompat.app.AppCompatActivity;
@@ -10,15 +13,46 @@ import androidx.core.view.WindowInsetsCompat;
 
 public class main extends AppCompatActivity {
 
+    private ImageButton imageButton4;
+    private ImageButton imageButton9;
+
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         EdgeToEdge.enable(this);
         setContentView(R.layout.main);
+
         ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.main), (v, insets) -> {
             Insets systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars());
             v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom);
             return insets;
         });
+
+
+        imageButton4 = findViewById(R.id.imageButton4);
+        imageButton9 = findViewById(R.id.imageButton9);
+
+
+        imageButton4.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                goToProfileActivity();
+            }
+        });
+
+
+        imageButton9.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                goToProfileActivity();
+            }
+        });
+    }
+
+
+    private void goToProfileActivity() {
+        Intent intent = new Intent(main.this, profile.class);
+        startActivity(intent);
+
     }
 }
