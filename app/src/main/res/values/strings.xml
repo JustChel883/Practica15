@@ -7,4 +7,10 @@
     <string name="donthaveanaccount">Еще нет аккаунта?</string>
     <string name="reg">Зарегистрируйтесь</string>
     <string name="todo1">TODO</string>
+    <string name="sign_in">Sign in</string>
+    <string name="profile">Профиль</string>
+    <string name="email">Email</string>
+    <string name="todo3">TODO</string>
+    <string name="sign_in2">Sign in</string>
+    <string name="register">Register</string>
 </resources>
