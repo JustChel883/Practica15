@@ -2,7 +2,6 @@ package com.example.practica15;
 
 import android.content.Intent;
 import android.os.Bundle;
-import android.view.View;
 import android.widget.Button;
 import android.widget.EditText;
 import android.widget.Toast;
@@ -17,8 +16,6 @@ public class login extends AppCompatActivity {
 
     private EditText editTextEmail;
     private EditText editTextPassword;
-    private Button buttonSignIn;
-    private Button buttonProfile;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -35,35 +32,29 @@ public class login extends AppCompatActivity {
 
         editTextEmail = findViewById(R.id.editTextTextEmailAddress);
         editTextPassword = findViewById(R.id.editTextTextPassword);
-        buttonSignIn = findViewById(R.id.button2);
-        buttonProfile = findViewById(R.id.button3);
+        Button buttonSignIn = findViewById(R.id.button2);
+        Button buttonProfile = findViewById(R.id.button3);
 
 
-        buttonSignIn.setOnClickListener(new View.OnClickListener() {
-            @Override
-            public void onClick(View v) {
+        buttonSignIn.setOnClickListener(v -> {
 
-                if (isFieldsValid()) {
-
-                    Intent intent = new Intent(login.this, main.class);
-                    startActivity(intent);
-
-                } else {
-
-                    Toast.makeText(login.this, "Пожалуйста, заполните все поля", Toast.LENGTH_SHORT).show();
-                }
-            }
-        });
-
-
-        buttonProfile.setOnClickListener(new View.OnClickListener() {
-            @Override
-            public void onClick(View v) {
+            if (isFieldsValid()) {
 
                 Intent intent = new Intent(login.this, main.class);
                 startActivity(intent);
 
+            } else {
+
+                Toast.makeText(login.this, "Пожалуйста, заполните все поля", Toast.LENGTH_SHORT).show();
             }
+        });
+
+
+        buttonProfile.setOnClickListener(v -> {
+
+            Intent intent = new Intent(login.this, main.class);
+            startActivity(intent);
+
         });
     }
 

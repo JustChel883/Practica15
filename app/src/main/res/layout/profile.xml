@@ -8,7 +8,6 @@
     android:background="#253334"
     tools:context=".profile">
 
-
     <androidx.cardview.widget.CardView
         android:id="@+id/cardLogo"
         android:layout_width="198dp"
@@ -26,8 +25,10 @@
             android:layout_width="match_parent"
             android:layout_height="match_parent"
             android:background="#253334"
+            android:contentDescription="@string/end"
             android:scaleType="fitCenter"
-            app:srcCompat="@drawable/logo__2_" />
+            app:srcCompat="@drawable/logo__2_"
+            tools:ignore="ContentDescription" />
 
     </androidx.cardview.widget.CardView>
 
@@ -39,18 +40,18 @@
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="@+id/cardLogo"
         android:layout_marginStart="16dp"
-        app:srcCompat="@drawable/hamburger" />
+        app:srcCompat="@drawable/hamburger"
+        tools:ignore="ContentDescription" />
 
     <Button
         android:id="@+id/button4"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:backgroundTint="#253334"
-        android:text="exit"
+        android:text="@string/exit"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintTop_toTopOf="@+id/cardLogo"
         android:layout_marginEnd="16dp" />
-
 
     <androidx.cardview.widget.CardView
         android:id="@+id/cardProfile"
@@ -69,7 +70,8 @@
             android:layout_width="match_parent"
             android:layout_height="match_parent"
             android:scaleType="centerCrop"
-            app:srcCompat="@drawable/profile_pic" />
+            app:srcCompat="@drawable/profile_pic"
+            tools:ignore="ContentDescription" />
 
     </androidx.cardview.widget.CardView>
 
@@ -78,7 +80,7 @@
         android:layout_width="0dp"
         android:layout_height="wrap_content"
         android:fontFamily="@font/alegreya"
-        android:text="Эмиль"
+        android:text="@string/emil_name"
         android:textAlignment="center"
         android:textColor="@color/white"
         android:textSize="24sp"
@@ -88,7 +90,6 @@
         app:layout_constraintTop_toBottomOf="@+id/cardProfile"
         android:layout_marginTop="12dp"
         tools:ignore="TextSizeCheck" />
-
 
     <androidx.constraintlayout.widget.Guideline
         android:id="@+id/guidelineStart"
@@ -103,7 +104,6 @@
         android:layout_height="wrap_content"
         android:orientation="vertical"
         app:layout_constraintGuide_percent="0.95" />
-
 
     <androidx.cardview.widget.CardView
         android:id="@+id/cardImage1"
@@ -127,8 +127,8 @@
                 android:layout_width="match_parent"
                 android:layout_height="match_parent"
                 android:scaleType="centerCrop"
-                app:srcCompat="@drawable/_2556223_paisagem15" />
-
+                app:srcCompat="@drawable/_2556223_paisagem15"
+                tools:ignore="ContentDescription" />
 
             <TextView
                 android:id="@+id/time1"
@@ -140,7 +140,7 @@
                 android:layout_marginBottom="8dp"
                 android:paddingHorizontal="6dp"
                 android:paddingVertical="2dp"
-                android:text="11:15"
+                android:text="@string/time_1"
                 android:textColor="@android:color/white"
                 android:textSize="12sp"
                 android:textStyle="bold" />
@@ -148,7 +148,6 @@
         </RelativeLayout>
 
     </androidx.cardview.widget.CardView>
-
 
     <androidx.cardview.widget.CardView
         android:id="@+id/cardImage2"
@@ -172,8 +171,8 @@
                 android:layout_width="match_parent"
                 android:layout_height="match_parent"
                 android:scaleType="centerCrop"
-                app:srcCompat="@drawable/unknown_6" />
-
+                app:srcCompat="@drawable/unknown_6"
+                tools:ignore="ContentDescription" />
 
             <TextView
                 android:id="@+id/time2"
@@ -185,7 +184,7 @@
                 android:layout_marginBottom="8dp"
                 android:paddingHorizontal="6dp"
                 android:paddingVertical="2dp"
-                android:text="14:30"
+                android:text="@string/time_2"
                 android:textColor="@android:color/white"
                 android:textSize="12sp"
                 android:textStyle="bold" />
@@ -193,7 +192,6 @@
         </RelativeLayout>
 
     </androidx.cardview.widget.CardView>
-
 
     <androidx.cardview.widget.CardView
         android:id="@+id/cardImage3"
@@ -216,8 +214,8 @@
                 android:layout_width="match_parent"
                 android:layout_height="match_parent"
                 android:scaleType="centerCrop"
-                app:srcCompat="@drawable/unknown_7" />
-
+                app:srcCompat="@drawable/unknown_7"
+                tools:ignore="ContentDescription" />
 
             <TextView
                 android:id="@+id/time3"
@@ -229,7 +227,7 @@
                 android:layout_marginBottom="8dp"
                 android:paddingHorizontal="6dp"
                 android:paddingVertical="2dp"
-                android:text="09:45"
+                android:text="@string/time_3"
                 android:textColor="@android:color/white"
                 android:textSize="12sp"
                 android:textStyle="bold" />
@@ -237,7 +235,6 @@
         </RelativeLayout>
 
     </androidx.cardview.widget.CardView>
-
 
     <androidx.cardview.widget.CardView
         android:id="@+id/cardImage4"
@@ -261,8 +258,8 @@
                 android:layout_width="match_parent"
                 android:layout_height="match_parent"
                 android:scaleType="centerCrop"
-                app:srcCompat="@drawable/sunset_d863fdd4" />
-
+                app:srcCompat="@drawable/sunset_d863fdd4"
+                tools:ignore="ContentDescription" />
 
             <TextView
                 android:id="@+id/time4"
@@ -274,7 +271,7 @@
                 android:layout_marginBottom="8dp"
                 android:paddingHorizontal="6dp"
                 android:paddingVertical="2dp"
-                android:text="18:20"
+                android:text="@string/time_4"
                 android:textColor="@android:color/white"
                 android:textSize="12sp"
                 android:textStyle="bold" />
@@ -282,7 +279,6 @@
         </RelativeLayout>
 
     </androidx.cardview.widget.CardView>
-
 
     <androidx.cardview.widget.CardView
         android:id="@+id/greenCard"
@@ -301,14 +297,12 @@
             android:layout_height="match_parent"
             android:padding="16dp">
 
-
             <View
                 android:id="@+id/plusHorizontal"
                 android:layout_width="40dp"
                 android:layout_height="6dp"
                 android:layout_centerInParent="true"
                 android:background="@android:color/white" />
-
 
             <View
                 android:layout_width="6dp"
@@ -320,7 +314,6 @@
 
     </androidx.cardview.widget.CardView>
 
-
     <ImageButton
         android:id="@+id/imageButton7"
         android:layout_width="155dp"
@@ -329,7 +322,8 @@
         android:background="@android:color/transparent"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintStart_toStartOf="parent"
-        app:srcCompat="@drawable/logo__2_" />
+        app:srcCompat="@drawable/logo__2_"
+        tools:ignore="ContentDescription" />
 
     <ImageButton
         android:id="@+id/imageButton8"
@@ -341,7 +335,8 @@
         app:layout_constraintStart_toEndOf="@+id/imageButton7"
         app:layout_constraintTop_toTopOf="@+id/imageButton7"
         android:layout_marginBottom="36dp"
-        app:srcCompat="@drawable/sound" />
+        app:srcCompat="@drawable/sound"
+        tools:ignore="ContentDescription" />
 
     <ImageButton
         android:id="@+id/imageButton9"
@@ -355,6 +350,7 @@
         app:layout_constraintStart_toEndOf="@+id/imageButton8"
         app:layout_constraintTop_toTopOf="@+id/imageButton7"
         android:layout_marginBottom="36dp"
-        app:srcCompat="@drawable/profile" />
+        app:srcCompat="@drawable/profile"
+        tools:ignore="ContentDescription" />
 
 </androidx.constraintlayout.widget.ConstraintLayout>

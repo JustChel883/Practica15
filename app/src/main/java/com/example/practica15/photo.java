@@ -1,6 +1,8 @@
 package com.example.practica15;
 
+import android.content.Intent;
 import android.os.Bundle;
+import android.widget.Button;
 
 import androidx.activity.EdgeToEdge;
 import androidx.appcompat.app.AppCompatActivity;
@@ -20,5 +22,9 @@ public class photo extends AppCompatActivity {
             v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom);
             return insets;
         });
+
+
+        Button button7 = findViewById(R.id.button7);
+        button7.setOnClickListener(v -> startActivity(new Intent(photo.this, login.class)));
     }
 }
